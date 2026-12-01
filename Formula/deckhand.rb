@@ -1,25 +1,25 @@
 class Deckhand < Formula
   desc "A lightweight agent workbench for your IDE terminal: Claude Code, Codex and Pi sessions in git worktrees"
   homepage "https://github.com/tejgor/deckhand"
-  version "3.6.0"
+  version "3.7.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/tejgor/deckhand/releases/download/v3.6.0/deckhand-aarch64-apple-darwin.tar.xz"
-      sha256 "1be7e15a4ffd4dcff86b2ab960bc7c2515c4b08856faa1654ab68b92306b6c7c"
+      url "https://github.com/tejgor/deckhand/releases/download/v3.7.0/deckhand-aarch64-apple-darwin.tar.xz"
+      sha256 "a21f56e5a6f9b8d4958fb7ae4baa53be38871113779300458abba403190d331d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tejgor/deckhand/releases/download/v3.6.0/deckhand-x86_64-apple-darwin.tar.xz"
-      sha256 "9d4abab63d188b22ec5189e93517d6d21c02e6f4077cae8e6eec32e214be1bee"
+      url "https://github.com/tejgor/deckhand/releases/download/v3.7.0/deckhand-x86_64-apple-darwin.tar.xz"
+      sha256 "1802e133b07283e4d16ea8a5ed2bf45291c4c5622001cf5936e559a35f7dbb8b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/tejgor/deckhand/releases/download/v3.6.0/deckhand-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4c85e441602d59e6f8803f19e1358fcf9aea42154a828858ba4807cac36e1296"
+      url "https://github.com/tejgor/deckhand/releases/download/v3.7.0/deckhand-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "be8c1ee07e93b276ede3f8fc232b712fbf4d68c223fa36fbd46445b980e17fcf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tejgor/deckhand/releases/download/v3.6.0/deckhand-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "6d7db10e69f94d57eba8b9528614263853eabe777e4f29e390a9676848dbaabe"
+      url "https://github.com/tejgor/deckhand/releases/download/v3.7.0/deckhand-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3d4a6edcc5bd347af4e4e925158df30992dfa1f97531406b6a0c8240e84a3629"
     end
   end
   license "MIT"
